@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Webpage</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            color: black;
+            padding: 30px;
+            width: 200px;
+            border: 2px solid blue;
+            box-sizing: border-box;
+        }
+
+        .box h3 {
+            color: darkblue;
+        }
+
+        .box p {
+            color: black;
+            font-size: 16px;
+        }
+
+        /* Tablet View */
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 480px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .box {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Responsive Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h2>Our Courses</h2>
+
+    <div class="container">
+
+        <div class="box">
+            <h3>C Programming</h3>
+            <p>Learn C Programming.</p>
+        </div>
+
+        <div class="box">
+            <h3>Web Development</h3>
+            <p>Learn HTML and CSS.</p>
+        </div>
+
+        <div class="box">
+            <h3>Python</h3>
+            <p>Learn Python Programming.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
